@@ -19,3 +19,7 @@
 |交互包|Bemi-开发交接.zip，目录 handover，排除 .npmrc、.env.example 及对应校验条目|
 |GitHub|[mumulin1117/Bemi](https://github.com/mumulin1117/Bemi)，公开，main|
 |首次交接提交|[06c439caded9a5624daa49d9e185cb587417fde4](https://github.com/mumulin1117/Bemi/commit/06c439caded9a5624daa49d9e185cb587417fde4)，已核对本地及 origin/main|
+|计划与 page-map|[3c42579943b05cef5a909dadb4abfd2a332a6b5b](https://github.com/mumulin1117/Bemi/commit/3c42579943b05cef5a909dadb4abfd2a332a6b5b)|
+|本轮开发提交|[a10447064d14998d476016f117cd49d13a92a1ad](https://github.com/mumulin1117/Bemi/commit/a10447064d14998d476016f117cd49d13a92a1ad)，本地开发构建 1798550194，详见[完成报告](完成报告.md)|
+
+测试包标识仅用于本地开发，未填入 Distribution 套装 ID。未重试 app 数据库，未改动登记或提交状态。
