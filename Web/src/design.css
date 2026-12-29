@@ -1,0 +1,62 @@
+@font-face {
+  font-family: 'DSEG';
+  font-weight: 700;
+  font-style: normal;
+  src: url('/fonts/DSEG7Classic-Bold.woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-weight: 400;
+  font-style: normal;
+  src: url('/fonts/nunito-sans-latin-400-normal.woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-weight: 600;
+  font-style: normal;
+  src: url('/fonts/nunito-sans-latin-600-normal.woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-weight: 700;
+  font-style: normal;
+  src: url('/fonts/nunito-sans-latin-700-normal.woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-weight: 800;
+  font-style: normal;
+  src: url('/fonts/nunito-sans-latin-800-normal.woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-weight: 900;
+  font-style: italic;
+  src: url('/fonts/nunito-sans-latin-900-italic.woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-weight: 900;
+  font-style: normal;
+  src: url('/fonts/nunito-sans-latin-900-normal.woff2');
+  font-display: swap;
+}
+:root {
+  --purple: #bd88ff;
+  --ink: #151419;
+  --yellow: #f9f35e;
+  --paper: #fffef7;
+  --gutter: 23px;
+  --heading: 41.6px;
+  --brand: 34px;
+  --radius: 15px;
+  --button: 48px;
+  --line: 2px solid var(--ink);
+  --gap: 12px;
+}

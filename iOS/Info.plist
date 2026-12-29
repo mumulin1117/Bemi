@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+<key>CFBundleName</key><string>Bemi</string>
+<key>CFBundleDisplayName</key><string>Bemi</string>
+<key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+<key>CFBundleVersion</key><string>$(CURRENT_PROJECT_VERSION)</string>
+<key>CFBundleShortVersionString</key><string>$(MARKETING_VERSION)</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleDevelopmentRegion</key><string>id</string>
+<key>CFBundleLocalizations</key><array><string>id</string><string>en</string></array>
+<key>CFBundleURLTypes</key><array><dict><key>CFBundleURLSchemes</key><array><string>bemi</string></array></dict></array>
+<key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
+<key>NSMicrophoneUsageDescription</key><string>Gunakan mikrofon untuk bicara di kanal, pesan suara, dan panggilan.</string>
+<key>NSCameraUsageDescription</key><string>Gunakan kamera untuk panggilan video dengan teman.</string>
+<key>NSPhotoLibraryUsageDescription</key><string>Pilih foto profil atau gambar untuk dikirim ke teman.</string>
+<key>UILaunchScreen</key><dict/>
+<key>BemiService</key><string>$(BEMI_SERVICE)</string>
+<key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+</dict></plist>
