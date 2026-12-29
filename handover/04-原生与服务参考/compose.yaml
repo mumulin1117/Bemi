@@ -1,0 +1,31 @@
+services:
+  voice:
+    build: ./server
+    restart: unless-stopped
+    environment:
+      HOST: 0.0.0.0
+      PORT: 8787
+      DATA_FILE: /app/data/tuned.json
+      ENROLLMENT_KEY: ${ENROLLMENT_KEY:?Set a private enrollment key in .env}
+    volumes:
+      - voice_data:/app/data
+    expose:
+      - "8787"
+  tls:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      VOICE_DOMAIN: ${VOICE_DOMAIN:?Set the domain pointing to this server}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./server/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - voice
+volumes:
+  voice_data:
+  caddy_data:
+  caddy_config:

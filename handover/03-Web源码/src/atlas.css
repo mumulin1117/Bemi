@@ -1,0 +1,48 @@
+html[data-atlas="overview"], html[data-atlas="overview"] body { height:auto; min-height:100%; overflow:auto; background:#eeeaf3; }
+html[data-atlas="overview"] #root { display:none; }
+.atlas-overview { color:#19151f; font-family:'Nunito Sans',sans-serif; }
+.atlas-toolbar { position:sticky; top:0; z-index:20; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 32px; background:#faf9fc; border-bottom:1px solid #d8d1e0; }
+.atlas-toolbar h1 { font-size:25px; margin:2px 0; font-weight:900; letter-spacing:-.6px; }
+.atlas-wordmark { font-size:22px; font-weight:900; font-style:italic; }
+.atlas-toolbar p { margin:3px 0 0; font-size:12px; color:#756880; }
+.atlas-controls { display:flex; flex-wrap:wrap; gap:16px; align-items:center; font-size:13px; }
+.atlas-controls input, .atlas-controls select { background:white; border:1px solid #b7acc6; border-radius:0; padding:9px; color:#19151f; }
+.atlas-controls input { width:175px; }
+.atlas-controls a { color:#44236f; font-weight:800; }
+.atlas-nav { display:flex; flex-wrap:wrap; gap:10px 22px; padding:16px 32px; border-bottom:1px solid #d8d1e0; background:#faf9fc; }
+.atlas-nav a { color:#594968; font-size:12px; text-decoration:none; font-weight:800; }
+.atlas-board { padding:30px 32px 80px; }
+.atlas-board section { scroll-margin-top:145px; margin-bottom:64px; }
+.atlas-section-heading { display:flex; gap:16px; align-items:baseline; border-bottom:1px solid #cbbfd5; margin-bottom:22px; padding-bottom:12px; }
+.atlas-section-heading h2 { font-size:21px; margin:0; }
+.atlas-section-heading > span { font-size:12px; color:#756880; }
+.atlas-grid { display:grid; grid-template-columns:repeat(auto-fill,var(--atlas-width)); gap:30px 24px; align-items:start; }
+.atlas-tile { min-width:0; }
+.atlas-tile-heading { display:flex; align-items:flex-start; gap:8px; min-height:48px; padding:0 0 10px; }
+.atlas-tile-heading > span { font-size:10px; letter-spacing:1px; color:#8b7f97; padding-top:4px; }
+.atlas-tile-heading h3 { font-size:13px; font-weight:800; margin:0; flex:1; }
+.atlas-tile-heading a { color:#614784; text-decoration:none; }
+.atlas-frame-wrap { position:relative; background:#bd88ff; overflow:hidden; border-radius:0; box-shadow:0 0 0 1px #d4c9e0; }
+.atlas-frame-wrap iframe { display:block; position:absolute; top:0; left:0; border:0; border-radius:0; transform-origin:top left; }
+.atlas-loading { position:absolute; top:24px; left:16px; font-size:12px; }
+/* The atlas is an app-owned presentation mode. Normal device runtime stays untouched. */
+html[data-atlas="frame"], html[data-atlas="frame"] body, html[data-atlas="frame"] #root { width:100%; height:100%; margin:0; overflow:hidden; }
+html[data-atlas="frame"] .phone-stage { display:block; padding:0; }
+html[data-atlas="frame"] .phone-scale-box, html[data-atlas="frame"] .phone-device, html[data-atlas="frame"] .device-screen { position:absolute!important; inset:0!important; width:100%!important; height:100%!important; transform:none!important; border-radius:0!important; box-shadow:none!important; }
+html[data-atlas="frame"] .phone-bezel, html[data-atlas="frame"] .device-camera, html[data-atlas="frame"] .device-menu-bar, html[data-atlas="frame"] .home-indicator-svg, html[data-atlas="frame"] .preview-tools { display:none!important; }
+/* Retain the shared iOS status bar and its native header safe area in every tile. */
+html[data-atlas="frame"] .device-screen, html[data-atlas="frame"] .tuned-app, html[data-atlas="frame"] .flow-screen { border-radius:0!important; }
+html[data-atlas="frame"] .bottom-sheet { max-height:calc(100% - 140px)!important; }
+/* Only the two catalog overview fixtures expand their complete picker contents. */
+html[data-atlas-expand-picker="true"] .bottom-sheet:has(.effects-grid, .sound-sticker-grid) {
+  top:140px; bottom:auto!important; max-height:none!important;
+}
+html[data-atlas-expand-picker="true"] .bottom-sheet:has(.effects-grid, .sound-sticker-grid) .sheet-content {
+  overflow:visible; flex-shrink:0;
+}
+html[data-atlas-expand-picker="true"] .effects-apply-dock,
+html[data-atlas-expand-picker="true"] .sticker-send-dock { position:relative; bottom:auto; }
+html[data-atlas="frame"] .mobile-scroll { scroll-behavior:auto; }
+html[data-atlas="frame"] .sticker-float { animation-play-state:paused!important; animation-delay:calc(var(--delay) - 3s)!important; }
+@media(max-width:700px) { .atlas-toolbar { position:relative; align-items:flex-start; flex-direction:column; padding:20px; } .atlas-board { padding:24px 20px; } .atlas-nav { padding:16px 20px; } }
+

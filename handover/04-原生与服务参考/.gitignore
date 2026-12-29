@@ -1,0 +1,10 @@
+.env
+server/data/*
+!server/data/.gitkeep
+server/node_modules/
+.build/
+checks/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store

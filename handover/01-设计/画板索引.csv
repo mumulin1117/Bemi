@@ -1,0 +1,165 @@
+﻿编号,模块,画板名称,屏幕宽,屏幕高,画板节点,屏幕节点,Figma,Web 预览参数,参考图,实现备注
+001,欢迎与登录注册,欢迎页 · 未勾选协议,390,844,2:27,2:32,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-27,?atlas=welcome-1,屏幕/001.png,品牌统一为 Bemi。协议勾选前后保留按钮位置，去掉重复提示。
+002,欢迎与登录注册,欢迎页 · 已同意协议,390,844,2:224,2:227,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-224,?atlas=welcome-2,屏幕/002.png,品牌统一为 Bemi。协议勾选前后保留按钮位置，去掉重复提示。
+003,欢迎与登录注册,登录方式 · 苹果与邮箱登录,390,844,2:336,2:339,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-336,?atlas=login-3,屏幕/003.png,品牌统一为 Bemi。协议勾选前后保留按钮位置，去掉重复提示。
+004,欢迎与登录注册,登录方式 · 已同意协议,390,844,2:420,2:423,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-420,?atlas=login-4,屏幕/004.png,品牌统一为 Bemi。协议勾选前后保留按钮位置，去掉重复提示。
+005,欢迎与登录注册,邮箱登录 · 空状态,390,844,2:480,2:483,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-480,?atlas=email-5,屏幕/005.png,
+006,欢迎与登录注册,邮箱登录 · 已填写，可继续,390,844,2:563,2:566,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-563,?atlas=email-6,屏幕/006.png,
+007,欢迎与登录注册,邮箱登录 · 邮箱格式错误,390,844,2:628,2:631,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-628,?atlas=email-7,屏幕/007.png,
+008,欢迎与登录注册,邮箱注册 · 空状态,390,844,2:696,2:699,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-696,?atlas=signup-8,屏幕/008.png,
+009,欢迎与登录注册,邮箱注册 · 已填写，可继续,390,844,2:760,2:763,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-760,?atlas=signup-9,屏幕/009.png,
+010,欢迎与登录注册,邮箱注册 · 邮箱格式错误,390,844,2:823,2:826,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-823,?atlas=signup-10,屏幕/010.png,
+011,欢迎与登录注册,账户找回 · 空状态,390,844,2:885,2:888,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-885,?atlas=recover-11,屏幕/011.png,
+012,欢迎与登录注册,账户找回 · 已填写，可继续,390,844,2:949,2:952,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-949,?atlas=recover-12,屏幕/012.png,
+013,欢迎与登录注册,账户找回 · 邮箱格式错误,390,844,2:1012,2:1015,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-1012,?atlas=recover-13,屏幕/013.png,
+016,欢迎与登录注册,邮箱验证 · 邮箱注册,390,844,2:1190,2:1193,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-1190,?atlas=verify-16,屏幕/016.png,标题与验证码输入说明之间留 8 px。保留错误反馈、验证码倒计时和重发入口。
+017,欢迎与登录注册,邮箱验证 · 登录验证,390,844,2:1246,2:1249,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-1246,?atlas=verify-17,屏幕/017.png,标题与验证码输入说明之间留 8 px。保留错误反馈、验证码倒计时和重发入口。
+018,欢迎与登录注册,邮箱验证 · 账户找回,390,844,2:1292,2:1295,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-1292,?atlas=verify-18,屏幕/018.png,标题与验证码输入说明之间留 8 px。保留错误反馈、验证码倒计时和重发入口。
+019,欢迎与登录注册,邮箱验证 · 验证码错误,390,844,2:1338,2:1341,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-1338,?atlas=verify-19,屏幕/019.png,标题与验证码输入说明之间留 8 px。保留错误反馈、验证码倒计时和重发入口。
+020,欢迎与登录注册,邮箱验证 · 可重新发送,390,844,2:1387,2:1390,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-1387,?atlas=verify-20,屏幕/020.png,标题与验证码输入说明之间留 8 px。保留错误反馈、验证码倒计时和重发入口。
+021,欢迎与登录注册,邮箱验证 · 账户不存在,390,844,2:1433,2:1436,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-1433,?atlas=verify-21,屏幕/021.png,标题与验证码输入说明之间留 8 px。保留错误反馈、验证码倒计时和重发入口。
+022,欢迎与登录注册,账户找回成功,390,844,2:1482,2:1485,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-1482,?atlas=recovered-22,屏幕/022.png,
+023,欢迎与登录注册,完善个人资料 · 空状态,390,844,2:1521,2:1524,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-1521,?atlas=setup-23,屏幕/023.png,不恢复口号或底部演示声明。权限被拒绝时保留系统设置路径。
+024,欢迎与登录注册,完善个人资料 · 准备就绪,390,844,2:1594,2:1597,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-1594,?atlas=setup-24,屏幕/024.png,不恢复口号或底部演示声明。权限被拒绝时保留系统设置路径。
+025,欢迎与登录注册,麦克风权限 · 申请权限,390,844,2:1648,2:1651,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-1648,?atlas=microphone-25,屏幕/025.png,不恢复口号或底部演示声明。权限被拒绝时保留系统设置路径。
+026,欢迎与登录注册,麦克风权限 · 权限被拒绝,390,844,2:1699,2:1702,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-1699,?atlas=microphone-26,屏幕/026.png,不恢复口号或底部演示声明。权限被拒绝时保留系统设置路径。
+027,欢迎与登录注册,通知权限 · 申请权限,390,844,2:1746,2:1749,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-1746,?atlas=notifications-27,屏幕/027.png,不恢复口号或底部演示声明。权限被拒绝时保留系统设置路径。
+028,欢迎与登录注册,通知权限 · 权限被拒绝,390,844,2:1789,2:1792,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-1789,?atlas=notifications-28,屏幕/028.png,不恢复口号或底部演示声明。权限被拒绝时保留系统设置路径。
+029,频道与发现,我的频道 · 已有内容,390,844,2:1839,2:1842,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-1839,?atlas=home-29,屏幕/029.png,
+030,频道与发现,我的频道 · 空状态,390,844,2:2006,2:2009,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-2006,?atlas=home-30,屏幕/030.png,
+031,频道与发现,我的频道 · 正在收听,390,914,2:2107,2:2110,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-2107,?atlas=home-31,屏幕/031.png,
+032,频道与发现,我的频道 · 已暂停,390,914,2:2241,2:2244,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-2241,?atlas=home-32,屏幕/032.png,
+033,频道与发现,我的频道 · 全部成员,390,844,2:2364,2:2367,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-2364,?atlas=home-33,屏幕/033.png,
+034,频道与发现,公开频道 70 · 空状态,390,844,2:2582,2:2585,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-2582,?atlas=public-34,屏幕/034.png,选中频道跟随中线，切换时大号数字、容量与选中项同步。满员或离线时不可加入。
+035,频道与发现,公开频道 71 · 可加入,390,844,2:2759,2:2762,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-2759,?atlas=public-35,屏幕/035.png,选中频道跟随中线，切换时大号数字、容量与选中项同步。满员或离线时不可加入。
+036,频道与发现,公开频道 72 · 可加入,390,844,2:2890,2:2893,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-2890,?atlas=public-36,屏幕/036.png,选中频道跟随中线，切换时大号数字、容量与选中项同步。满员或离线时不可加入。
+037,频道与发现,公开频道 73 · 人数已满,390,844,2:3026,2:3029,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-3026,?atlas=public-37,屏幕/037.png,选中频道跟随中线，切换时大号数字、容量与选中项同步。满员或离线时不可加入。
+038,频道与发现,公开频道 74 · 暂不可用,390,844,2:3162,2:3165,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-3162,?atlas=public-38,屏幕/038.png,选中频道跟随中线，切换时大号数字、容量与选中项同步。满员或离线时不可加入。
+039,频道与发现,切换当前频道 · 确认弹窗,390,844,2:3290,2:3293,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-3290,?atlas=public-39,屏幕/039.png,选中频道跟随中线，切换时大号数字、容量与选中项同步。满员或离线时不可加入。
+040,频道与发现,直播发现 · 为你推荐,390,1556,2:3477,2:3480,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-3477,?atlas=live-40,屏幕/040.png,
+044,频道与发现,直播发现 · 暂无好友开播,390,844,2:3774,2:3777,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-3774,?atlas=live-44,屏幕/044.png,
+045,频道与发现,创建频道 · 空状态,390,844,2:3848,2:3851,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-3848,?atlas=create-45,屏幕/045.png,直接呈现表单或邀请码卡片。不要补回导航下方的装饰标题。
+046,频道与发现,创建频道 · 已填写,390,844,2:3906,2:3909,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-3906,?atlas=create-46,屏幕/046.png,直接呈现表单或邀请码卡片。不要补回导航下方的装饰标题。
+047,频道与发现,创建频道 · 输入校验,390,844,2:3958,2:3961,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-3958,?atlas=create-47,屏幕/047.png,直接呈现表单或邀请码卡片。不要补回导航下方的装饰标题。
+048,频道与发现,加入频道 · 输入邀请码,390,844,2:4010,2:4013,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-4010,?atlas=join-48,屏幕/048.png,直接呈现表单或邀请码卡片。不要补回导航下方的装饰标题。
+049,频道与发现,加入频道 · 邀请码错误,390,844,2:4062,2:4065,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-4062,?atlas=join-49,屏幕/049.png,直接呈现表单或邀请码卡片。不要补回导航下方的装饰标题。
+050,频道与发现,加入频道 · 已找到频道,390,844,2:4110,2:4113,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-4110,?atlas=join-50,屏幕/050.png,展示已输入的 NIGHT01 和 7/12 计数。未登录时主按钮引导登录，登录成功后应回到邀请流程。
+051,频道与发现,邀请好友,390,844,2:4203,2:4206,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-4203,?atlas=invite-51,屏幕/051.png,直接呈现表单或邀请码卡片。不要补回导航下方的装饰标题。
+052,频道与发现,频道创建成功,390,844,2:4278,2:4281,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-4278,?atlas=invite-52,屏幕/052.png,直接呈现表单或邀请码卡片。不要补回导航下方的装饰标题。
+053,频道与发现,频道邀请 · 邀请码已复制,390,844,2:4338,2:4341,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-4338,?atlas=invite-53,屏幕/053.png,直接呈现表单或邀请码卡片。不要补回导航下方的装饰标题。
+054,频道与发现,频道详情 · 创建者视角,390,1156,2:4395,2:4398,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-4395,?atlas=details-54,屏幕/054.png,
+055,频道与发现,频道详情 · 成员视角,390,1041,2:4558,2:4561,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-4558,?atlas=details-55,屏幕/055.png,
+056,频道与发现,删除频道 · 确认弹窗,390,844,2:4682,2:4685,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-4682,?atlas=details-56,屏幕/056.png,本图是创建者删除频道确认。原型索引的 Leave channel 标签不准确，普通成员离开频道是另一操作。
+057,频道与发现,公开频道信息,390,1065,2:4847,2:4850,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-4847,?atlas=public-details-57,屏幕/057.png,
+058,频道与发现,编辑频道,390,844,2:4958,2:4961,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-4958,?atlas=edit-channel-58,屏幕/058.png,直接呈现表单或邀请码卡片。不要补回导航下方的装饰标题。
+180,频道与发现,加入频道 · 需要先登录,390,844,2:5153,2:5156,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-5153,?atlas=join-180,屏幕/180.png,展示已输入的 NIGHT01 和 7/12 计数。未登录时主按钮引导登录，登录成功后应回到邀请流程。
+183,频道与发现,编辑频道 · 输入校验,390,844,2:5237,2:5240,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-5237,?atlas=edit-channel-183,屏幕/183.png,直接呈现表单或邀请码卡片。不要补回导航下方的装饰标题。
+059,频道状态与操作,频道房间 · 准备就绪,390,851,2:5286,2:5289,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-5286,?atlas=room-59,屏幕/059.png,未开始发送时不显示他人能听见的提示。松开按钮后，延迟返回的授权不得触发发送。
+060,频道状态与操作,频道房间 · 连接中,390,851,2:5496,2:5499,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-5496,?atlas=room-60,屏幕/060.png,未开始发送时不显示他人能听见的提示。松开按钮后，延迟返回的授权不得触发发送。
+061,频道状态与操作,频道房间 · 连接已断开,390,883,2:5653,2:5656,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-5653,?atlas=room-61,屏幕/061.png,
+062,频道状态与操作,频道房间 · 已暂停,390,883,2:5809,2:5812,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-5809,?atlas=room-62,屏幕/062.png,
+063,频道状态与操作,频道房间 · 麦克风关闭,390,883,2:5961,2:5964,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-5961,?atlas=room-63,屏幕/063.png,
+064,频道状态与操作,频道房间 · 好友正在讲话,390,851,2:6113,2:6116,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-6113,?atlas=room-64,屏幕/064.png,
+065,频道状态与操作,频道房间 · 麦克风连接中,390,851,2:6282,2:6285,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-6282,?atlas=room-65,屏幕/065.png,未开始发送时不显示他人能听见的提示。松开按钮后，延迟返回的授权不得触发发送。
+066,频道状态与操作,频道房间 · 按住讲话 · 正在讲话,390,848,2:6431,2:6434,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-6431,?atlas=room-66,屏幕/066.png,只有取得发言权且音频发送成功后才显示讲话状态。显示计时，松开或到 30 秒时停止。
+067,频道状态与操作,频道房间 · 暂无人收听,390,847,2:6619,2:6622,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-6619,?atlas=room-67,屏幕/067.png,无人收听时不允许讲话。区分暂无成员、暂时无人在线、暂停与断网。
+068,频道状态与操作,频道房间 · 空私密频道,390,845,2:6724,2:6727,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-6724,?atlas=room-68,屏幕/068.png,无人收听时不允许讲话。区分暂无成员、暂时无人在线、暂停与断网。
+069,频道状态与操作,频道房间 · 频道已关闭,390,844,2:6885,2:6888,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-6885,?atlas=room-69,屏幕/069.png,
+070,频道状态与操作,频道房间 · 全部成员,390,844,2:6942,2:6945,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-6942,?atlas=room-70,屏幕/070.png,
+071,频道状态与操作,频道房间 · 成员操作,390,844,2:7169,2:7172,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-7169,?atlas=room-71,屏幕/071.png,
+072,频道状态与操作,频道房间 · 屏蔽成员确认,390,844,2:7377,2:7380,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-7377,?atlas=room-72,屏幕/072.png,
+073,频道状态与操作,公开频道房间 · 已连接,390,851,2:7549,2:7552,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-7549,?atlas=public-room-73,屏幕/073.png,未开始发送时不显示他人能听见的提示。松开按钮后，延迟返回的授权不得触发发送。
+074,频道状态与操作,公开频道房间 · 空状态,390,847,2:7702,2:7705,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-7702,?atlas=public-room-74,屏幕/074.png,无人收听时不允许讲话。区分暂无成员、暂时无人在线、暂停与断网。
+184,频道状态与操作,成员 · 已静音,390,844,2:7796,2:7799,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-7796,?atlas=room-184,屏幕/184.png,
+185,频道状态与操作,成员 · 已屏蔽,390,844,2:7998,2:8001,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-7998,?atlas=room-185,屏幕/185.png,
+186,频道状态与操作,空频道 · 已暂停,390,845,2:8192,2:8195,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-8192,?atlas=room-186,屏幕/186.png,无人收听时不允许讲话。区分暂无成员、暂时无人在线、暂停与断网。
+187,频道状态与操作,空频道 · 连接已断开,390,880,2:8304,2:8307,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-8304,?atlas=room-187,屏幕/187.png,无人收听时不允许讲话。区分暂无成员、暂时无人在线、暂停与断网。
+201,频道状态与操作,公开频道房间 · 按住讲话 · 正在讲话,390,848,2:8421,2:8424,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-8421,?atlas=public-room-201,屏幕/201.png,只有取得发言权且音频发送成功后才显示讲话状态。显示计时，松开或到 30 秒时停止。
+076,变声音效与有声表情,变声音效 · 选中效果,390,1478,2:8605,2:8608,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-8605,?atlas=room-76,屏幕/076.png,试听免扣费。确认后核对余额和当前效果，防重复扣费。预览音频只在本地播放。
+083,变声音效与有声表情,变声音效 · 确认购买,390,844,2:9186,2:9189,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-9186,?atlas=room-83,屏幕/083.png,试听免扣费。确认后核对余额和当前效果，防重复扣费。预览音频只在本地播放。
+084,变声音效与有声表情,变声音效 · 金币不足,390,844,2:9410,2:9413,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-9410,?atlas=room-84,屏幕/084.png,试听免扣费。确认后核对余额和当前效果，防重复扣费。预览音频只在本地播放。
+085,变声音效与有声表情,变声音效 · 试听失败,390,844,2:9830,2:9833,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-9830,?atlas=room-85,屏幕/085.png,试听免扣费。确认后核对余额和当前效果，防重复扣费。预览音频只在本地播放。
+086,变声音效与有声表情,变声音效 · 音效使用中,390,844,2:10242,2:10245,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-10242,?atlas=room-86,屏幕/086.png,试听免扣费。确认后核对余额和当前效果，防重复扣费。预览音频只在本地播放。
+088,变声音效与有声表情,有声表情 · 选中效果,390,1144,2:10653,2:10656,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-10653,?atlas=room-88,屏幕/088.png,试听免扣费。确认后核对余额和当前效果，防重复扣费。预览音频只在本地播放。
+099,变声音效与有声表情,有声表情 · 金币不足,390,844,2:11015,2:11018,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-11015,?atlas=room-99,屏幕/099.png,试听免扣费。确认后核对余额和当前效果，防重复扣费。预览音频只在本地播放。
+100,变声音效与有声表情,有声表情 · 已暂停,390,844,2:11376,2:11379,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-11376,?atlas=room-100,屏幕/100.png,试听免扣费。确认后核对余额和当前效果，防重复扣费。预览音频只在本地播放。
+101,变声音效与有声表情,有声表情 · 播放失败,390,844,2:11736,2:11739,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-11736,?atlas=room-101,屏幕/101.png,试听免扣费。确认后核对余额和当前效果，防重复扣费。预览音频只在本地播放。
+102,变声音效与有声表情,有声表情 · 发送后表情漂浮效果,390,851,2:12097,2:12100,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-12097,?atlas=room-102,屏幕/102.png,试听免扣费。确认后核对余额和当前效果，防重复扣费。预览音频只在本地播放。
+198,变声音效与有声表情,变声音效 · 正在试听,390,844,2:12248,2:12251,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-12248,?atlas=room-198,屏幕/198.png,试听免扣费。确认后核对余额和当前效果，防重复扣费。预览音频只在本地播放。
+199,变声音效与有声表情,有声表情 · 正在试听,390,844,2:12658,2:12661,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-12658,?atlas=room-199,屏幕/199.png,试听免扣费。确认后核对余额和当前效果，防重复扣费。预览音频只在本地播放。
+200,变声音效与有声表情,有声表情 · 发送中,390,844,2:13017,2:13020,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-13017,?atlas=room-200,屏幕/200.png,试听免扣费。确认后核对余额和当前效果，防重复扣费。预览音频只在本地播放。
+103,好友与用户主页,好友 · 已有内容,390,875,2:13381,2:13384,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-13381,?atlas=friends-103,屏幕/103.png,
+104,好友与用户主页,好友 · 空状态,390,844,2:13506,2:13509,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-13506,?atlas=friends-104,屏幕/104.png,
+105,好友与用户主页,好友推荐,390,844,2:13593,2:13596,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-13593,?atlas=suggestions-105,屏幕/105.png,
+106,好友与用户主页,好友推荐 · 已全部添加,390,844,2:13743,2:13746,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-13743,?atlas=suggestions-106,屏幕/106.png,
+107,好友与用户主页,好友申请 · 收到与发出的申请,390,844,2:13824,2:13827,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-13824,?atlas=requests-107,屏幕/107.png,
+108,好友与用户主页,好友申请 · 空状态,390,844,2:13947,2:13950,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-13947,?atlas=requests-108,屏幕/108.png,
+109,好友与用户主页,查找好友 · 空状态,390,844,2:14024,2:14027,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-14024,?atlas=find-109,屏幕/109.png,搜索框上方不显示口号。查无结果时显示一次空状态，并提供重试。
+110,好友与用户主页,查找好友 · 搜索结果,390,844,2:14077,2:14080,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-14077,?atlas=find-110,屏幕/110.png,搜索框上方不显示口号。查无结果时显示一次空状态，并提供重试。
+111,好友与用户主页,查找好友 · 无搜索结果,390,844,2:14131,2:14134,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-14131,?atlas=find-111,屏幕/111.png,搜索框上方不显示口号。查无结果时显示一次空状态，并提供重试。
+112,好友与用户主页,用户主页 · 已是好友,390,868,2:14181,2:14184,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-14181,?atlas=friend-112,屏幕/112.png,
+113,好友与用户主页,用户主页 · 尚未添加,390,811,2:14293,2:14296,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-14293,?atlas=friend-113,屏幕/113.png,
+115,好友与用户主页,用户主页 · 已发送好友申请,390,846,2:14458,2:14461,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-14458,?atlas=friend-115,屏幕/115.png,
+117,好友与用户主页,用户主页 · 更多操作,390,844,2:14622,2:14625,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-14622,?atlas=friend-117,屏幕/117.png,
+118,好友与用户主页,用户主页 · 屏蔽确认,390,844,2:14753,2:14756,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-14753,?atlas=friend-118,屏幕/118.png,
+119,好友与用户主页,用户主页 · 移除好友确认,390,844,2:14858,2:14861,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-14858,?atlas=friend-119,屏幕/119.png,
+120,好友与用户主页,用户主页 · 邀请加入频道,390,844,2:14963,2:14966,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-14963,?atlas=friend-120,屏幕/120.png,
+121,好友与用户主页,好友隐私与安全,390,844,2:15102,2:15105,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-15102,?atlas=safety-121,屏幕/121.png,
+188,好友与用户主页,邀请好友 · 暂无可邀请频道,390,844,2:15166,2:15169,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-15166,?atlas=friend-188,屏幕/188.png,
+189,好友与用户主页,安全设置 · 屏蔽确认,390,844,2:15252,2:15255,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-15252,?atlas=safety-189,屏幕/189.png,
+122,私聊与视频通话,私聊 · 聊天记录,390,1002,2:15336,2:15339,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-15336,?atlas=chat-122,屏幕/122.png,
+123,私聊与视频通话,私聊 · 暂无消息,390,844,2:15476,2:15479,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-15476,?atlas=chat-123,屏幕/123.png,
+124,私聊与视频通话,私聊 · 暂不可用,390,1186,2:15549,2:15552,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-15549,?atlas=chat-124,屏幕/124.png,
+125,私聊与视频通话,私聊 · 更多操作,390,844,2:15678,2:15681,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-15678,?atlas=chat-125,屏幕/125.png,
+126,私聊与视频通话,私聊 · 消息草稿,390,1002,2:15836,2:15839,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-15836,?atlas=chat-126,屏幕/126.png,
+130,私聊与视频通话,私聊 · 选择表情,390,844,2:16385,2:16388,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-16385,?atlas=chat-130,屏幕/130.png,
+131,私聊与视频通话,私聊 · 语音输入,390,1002,2:16561,2:16564,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-16561,?atlas=chat-131,屏幕/131.png,
+132,私聊与视频通话,私聊 · 录音中,390,1002,2:16684,2:16687,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-16684,?atlas=chat-132,屏幕/132.png,
+133,私聊与视频通话,私聊 · 取消录音,390,1002,2:16814,2:16817,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-16814,?atlas=chat-133,屏幕/133.png,
+134,私聊与视频通话,私聊 · 语音发送预览,390,844,2:16945,2:16948,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-16945,?atlas=chat-134,屏幕/134.png,
+136,私聊与视频通话,视频通话 · 权限申请,390,844,2:17181,2:17184,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-17181,?atlas=video-136,屏幕/136.png,
+139,私聊与视频通话,视频通话 · 呼叫中,390,844,2:17386,2:17389,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-17386,?atlas=video-139,屏幕/139.png,
+140,私聊与视频通话,视频通话 · 已连接,390,844,2:17451,2:17454,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-17451,?atlas=video-140,屏幕/140.png,
+141,私聊与视频通话,视频通话 · 麦克风和摄像头关闭,390,844,2:17530,2:17533,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-17530,?atlas=video-141,屏幕/141.png,
+142,私聊与视频通话,视频通话 · 通话已结束,390,844,2:17580,2:17583,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-17580,?atlas=video-142,屏幕/142.png,保留具体通话结果，收起重复的离线说明，操作按钮跟随结果标题。
+143,私聊与视频通话,视频通话 · 通话已取消,390,844,2:17646,2:17649,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-17646,?atlas=video-143,屏幕/143.png,保留具体通话结果，收起重复的离线说明，操作按钮跟随结果标题。
+144,私聊与视频通话,视频通话 · 无人接听,390,844,2:17706,2:17709,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-17706,?atlas=video-144,屏幕/144.png,保留具体通话结果，收起重复的离线说明，操作按钮跟随结果标题。
+145,私聊与视频通话,视频通话 · 通话被拒绝,390,844,2:17766,2:17769,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-17766,?atlas=video-145,屏幕/145.png,保留具体通话结果，收起重复的离线说明，操作按钮跟随结果标题。
+146,私聊与视频通话,视频通话 · 连接中断,390,844,2:17826,2:17829,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-17826,?atlas=video-146,屏幕/146.png,保留具体通话结果，收起重复的离线说明，操作按钮跟随结果标题。
+147,私聊与视频通话,视频通话 · 仅好友可通话,390,844,2:17886,2:17889,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-17886,?atlas=video-147,屏幕/147.png,
+148,设置、钱包与账户,个人中心 · 示例个人资料,390,1070,2:17925,2:17928,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-17925,?atlas=profile-148,屏幕/148.png,
+149,设置、钱包与账户,个人中心 · 默认字母头像,390,1070,2:18052,2:18055,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-18052,?atlas=profile-149,屏幕/149.png,
+150,设置、钱包与账户,编辑个人资料,390,844,2:18175,2:18178,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-18175,?atlas=edit-profile-150,屏幕/150.png,
+151,设置、钱包与账户,声音与触感,390,844,2:18236,2:18239,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-18236,?atlas=audio-151,屏幕/151.png,设置列表或色板直接跟在导航后。主题展示使用频道示例。
+152,设置、钱包与账户,隐私与免打扰,390,844,2:18322,2:18325,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-18322,?atlas=privacy-152,屏幕/152.png,设置列表或色板直接跟在导航后。主题展示使用频道示例。
+153,设置、钱包与账户,应用权限 · 已开启,390,844,2:18380,2:18383,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-18380,?atlas=permissions-153,屏幕/153.png,设置列表或色板直接跟在导航后。主题展示使用频道示例。
+154,设置、钱包与账户,应用权限 · 已关闭,390,844,2:18438,2:18441,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-18438,?atlas=permissions-154,屏幕/154.png,设置列表或色板直接跟在导航后。主题展示使用频道示例。
+155,设置、钱包与账户,主题颜色 · 薰衣草紫,390,844,2:18496,2:18499,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-18496,?atlas=theme-155,屏幕/155.png,设置列表或色板直接跟在导航后。主题展示使用频道示例。
+156,设置、钱包与账户,主题颜色 · 蜜桃橙,390,844,2:18555,2:18558,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-18555,?atlas=theme-156,屏幕/156.png,设置列表或色板直接跟在导航后。主题展示使用频道示例。
+157,设置、钱包与账户,主题颜色 · 薄荷绿,390,844,2:18610,2:18613,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-18610,?atlas=theme-157,屏幕/157.png,设置列表或色板直接跟在导航后。主题展示使用频道示例。
+158,设置、钱包与账户,主题颜色 · 天空蓝,390,844,2:18665,2:18668,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-18665,?atlas=theme-158,屏幕/158.png,设置列表或色板直接跟在导航后。主题展示使用频道示例。
+159,设置、钱包与账户,主题颜色 · 玫瑰粉,390,844,2:18720,2:18723,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-18720,?atlas=theme-159,屏幕/159.png,设置列表或色板直接跟在导航后。主题展示使用频道示例。
+160,设置、钱包与账户,金币充值 · 选中效果,390,844,2:18775,2:18778,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-18775,?atlas=coins-160,屏幕/160.png,保留币数、赠送额、币种、金额与确认步骤。当前交易只在本地模拟。
+161,设置、钱包与账户,金币充值 · 确认弹窗,390,844,2:18922,2:18925,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-18922,?atlas=coins-161,屏幕/161.png,保留币数、赠送额、币种、金额与确认步骤。当前交易只在本地模拟。
+162,设置、钱包与账户,金币充值 · 充值成功,390,844,2:19087,2:19090,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-19087,?atlas=coins-162,屏幕/162.png,保留币数、赠送额、币种、金额与确认步骤。当前交易只在本地模拟。
+163,设置、钱包与账户,金币明细 · 已有内容,390,844,2:19239,2:19242,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-19239,?atlas=history-163,屏幕/163.png,
+164,设置、钱包与账户,金币明细 · 空状态,390,844,2:19293,2:19296,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-19293,?atlas=history-164,屏幕/164.png,
+165,设置、钱包与账户,账户与登录,390,844,2:19324,2:19327,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-19324,?atlas=account-165,屏幕/165.png,
+166,设置、钱包与账户,退出登录 · 确认弹窗,390,844,2:19388,2:19391,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-19388,?atlas=account-166,屏幕/166.png,
+167,设置、钱包与账户,删除账户 · 确认弹窗,390,844,2:19469,2:19472,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-19469,?atlas=delete-167,屏幕/167.png,说明清理范围及不可撤销的后果。此处为本地数据清除演示，服务端注销另行实现。
+168,设置、钱包与账户,删除账户 · 准备就绪,390,844,2:19521,2:19524,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-19521,?atlas=delete-168,屏幕/168.png,说明清理范围及不可撤销的后果。此处为本地数据清除演示，服务端注销另行实现。
+179,设置、钱包与账户,主题颜色 · 快捷切换,390,844,2:5003,2:5006,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-5003,?atlas=home-179,屏幕/179.png,
+190,设置、钱包与账户,声音与触感 · 已关闭,390,844,2:19573,2:19576,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-19573,?atlas=audio-190,屏幕/190.png,设置列表或色板直接跟在导航后。主题展示使用频道示例。
+191,设置、钱包与账户,隐私设置 · 免打扰与屏蔽名单,390,844,2:19658,2:19661,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-19658,?atlas=privacy-191,屏幕/191.png,设置列表或色板直接跟在导航后。主题展示使用频道示例。
+192,设置、钱包与账户,账户 · 未绑定邮箱,390,844,2:19724,2:19727,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-19724,?atlas=account-192,屏幕/192.png,
+169,安全、帮助与协议,举报用户 · 选择原因,390,844,2:19792,2:19795,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-19792,?atlas=report-169,屏幕/169.png,举报预览结果明确表示没有实际提交。正式举报需接入服务端和审核流程。
+170,安全、帮助与协议,举报用户 · 已填写,390,844,2:19857,2:19860,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-19857,?atlas=report-170,屏幕/170.png,举报预览结果明确表示没有实际提交。正式举报需接入服务端和审核流程。
+171,安全、帮助与协议,举报用户 · 举报完成,390,844,2:19915,2:19918,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-19915,?atlas=report-171,屏幕/171.png,举报预览结果明确表示没有实际提交。正式举报需接入服务端和审核流程。
+172,安全、帮助与协议,举报频道 · 选择原因,390,844,2:19950,2:19953,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-19950,?atlas=channel-report-172,屏幕/172.png,举报预览结果明确表示没有实际提交。正式举报需接入服务端和审核流程。
+173,安全、帮助与协议,举报频道 · 举报完成,390,844,2:20030,2:20033,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-20030,?atlas=channel-report-173,屏幕/173.png,举报预览结果明确表示没有实际提交。正式举报需接入服务端和审核流程。
+174,安全、帮助与协议,帮助中心,390,844,2:20065,2:20068,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-20065,?atlas=help-174,屏幕/174.png,
+175,安全、帮助与协议,帮助中心 · 展开全部解答,390,844,2:20132,2:20135,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-20132,?atlas=help-175,屏幕/175.png,
+176,安全、帮助与协议,关于 Bemi,390,844,2:20211,2:20214,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-20211,?atlas=about-176,屏幕/176.png,
+177,安全、帮助与协议,用户协议,390,1519,2:20259,2:20262,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-20259,?atlas=terms-177,屏幕/177.png,当前文本是产品演示草案。上线前需确认运营主体、适用条款和隐私政策。
+178,安全、帮助与协议,隐私政策,390,1449,2:20340,2:20343,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=2-20340,?atlas=policy-178,屏幕/178.png,当前文本是产品演示草案。上线前需确认运营主体、适用条款和隐私政策。
+202,安全、帮助与协议,注册 · 社区规则,390,844,51:620,51:623,https://www.figma.com/design/7mZOSIR4IVC3lI9Nrk53jo/?node-id=51-620,仅设计稿,屏幕/202.png,仅有 Figma 设计。原型未接入该页，注册中的展示时机和同意记录方式待产品确认。

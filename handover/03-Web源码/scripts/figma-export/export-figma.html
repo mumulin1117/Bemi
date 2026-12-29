@@ -1,0 +1,90 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>Bemi HTML export</title>
+<style>body{font:16px system-ui;padding:32px;background:#eeeaf3;color:#19151f}button,a{display:inline-block;padding:14px 22px;background:#fff;border:2px solid;border-radius:12px;color:inherit;font-weight:700}#frames{position:fixed;left:-2000px;top:0}iframe{width:390px;height:844px;border:0;display:block}progress{width:420px}</style>
+<h1>Bemi · Figma HTML 导出</h1><p id="status">准备导出 173 个页面</p><progress id="progress" value="0" max="173"></progress><p><button id="start">生成完整 HTML</button> <a id="download" hidden>下载 HTML</a></p><div id="frames"></div>
+<script type="module">
+import RefreshRuntime from '/@react-refresh';
+RefreshRuntime.injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => type => type;
+window.__vite_plugin_react_preamble_installed__ = true;
+const {atlasCases} = await import('/src/atlas.tsx');
+import {atlasLabel} from '/src/atlas-labels.ts';
+const status=document.querySelector('#status'),progress=document.querySelector('#progress'),start=document.querySelector('#start'),download=document.querySelector('#download');
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const escape=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const assets=new Map(),styles=new Map(),pseudoStyles=[];
+async function asset(url){
+  if(!url||url.startsWith('data:')||url.startsWith('#'))return url;
+  const absolute=new URL(url,location.href).href;
+  if(!assets.has(absolute))assets.set(absolute,(async()=>{const response=await fetch(absolute);if(!response.ok)throw Error('Asset unavailable: '+url);const blob=await response.blob();return await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(blob);});})());
+  return assets.get(absolute);
+}
+const props=['display','position','top','right','bottom','left','z-index','width','height','min-width','min-height','max-width','max-height','box-sizing','margin','padding','border','border-top','border-right','border-bottom','border-left','border-radius','outline','background-color','background-image','background-size','background-position','background-repeat','box-shadow','color','opacity','font-family','font-size','font-weight','font-style','line-height','letter-spacing','text-align','text-decoration','text-transform','white-space','word-break','overflow-wrap','vertical-align','overflow','overflow-x','overflow-y','object-fit','object-position','flex','flex-direction','flex-wrap','flex-shrink','flex-grow','flex-basis','align-items','align-self','justify-content','gap','row-gap','column-gap','grid-template-columns','grid-template-rows','grid-column','grid-row','place-items','transform','transform-origin','transform-box','filter','clip-path','isolation','fill','fill-opacity','stroke','stroke-width','stroke-linecap','stroke-linejoin','stroke-dasharray','paint-order','appearance'];
+async function copy(node,win,prefix){
+  if(node.nodeType===3)return escape(node.textContent);
+  if(node.nodeType!==1)return '';
+  const tag=node.localName;
+  if(['script','style','link','audio','video','canvas'].includes(tag))return '';
+  const c=win.getComputedStyle(node);
+  if(c.display==='none'||c.visibility==='hidden'||node.classList.contains('mobile-cursor'))return '';
+  const rewrite=s=>s.replace(/url\(["']?[^)"']*#([^)'"\s]+)["']?\)/g,(_,id)=>`url(#${prefix}${id})`);
+  let css=props.map(p=>`${p}:${rewrite(c.getPropertyValue(p))}`).join(';');
+  css=await replaceUrls(css);
+  const pseudos=[];
+  for(const kind of ['before','after']){
+    const pc=win.getComputedStyle(node,'::'+kind);
+    if(pc.content==='none'||pc.content==='normal'||pc.display==='none')continue;
+    const rules=await replaceUrls(props.map(p=>`${p}:${rewrite(pc.getPropertyValue(p))}`).join(';')+';content:'+pc.content);
+    pseudos.push([kind,rules]);
+  }
+  if(pseudos.length)css+=';--export-pseudo-id:'+styles.size;
+  let cls=styles.get(css);if(!cls){cls='e'+styles.size;styles.set(css,cls);}
+  for(const [kind,rules] of pseudos)pseudoStyles.push(`.${cls}::${kind}{${rules}}`);
+  const attrs=[];
+  for(const a of node.attributes){
+    if(['class','style'].includes(a.name)||a.name.startsWith('on')||a.name.startsWith('data-'))continue;
+    let value=a.value;
+    if(a.name==='id')value=prefix+value;
+    if(a.name==='src'||((a.name==='href'||a.name==='xlink:href')&&tag==='image'))value=await asset(value);
+    else if((a.name==='href'||a.name==='xlink:href')&&value.startsWith('#'))value='#'+prefix+value.slice(1);
+    else if(a.name==='href'&&tag==='a')continue;
+    value=rewrite(value);attrs.push(`${a.name}="${escape(value)}"`);
+  }
+  if(tag==='input'){attrs.push(`value="${escape(node.value)}"`);if(node.checked)attrs.push('checked');}
+  const children=await Promise.all(Array.from(node.childNodes).map(n=>copy(n,win,prefix)));
+  if(['br','hr','input','img','meta','link','source','area','base','col','embed','param','track','wbr'].includes(tag))return `<${tag} class="${cls}" ${attrs.join(' ')}>`;
+  return `<${tag} class="${cls}" ${attrs.join(' ')}>${tag==='textarea'?escape(node.value):children.join('')}</${tag}>`;
+}
+async function replaceUrls(css){
+  const matches=[...css.matchAll(/url\(["']?([^)'"\s]+)["']?\)/g)];
+  for(const match of matches)if(!match[1].startsWith('#'))css=css.replace(match[0],`url("${await asset(match[1])}")`);
+  return css;
+}
+async function capture(item){
+ const frame=document.createElement('iframe');frame.title=atlasLabel(item.title);frame.src='/?atlas='+item.id;
+ let height=844;const resize=e=>{if(e.source===frame.contentWindow&&e.data?.type==='bemi-atlas-size'){height=e.data.height;frame.style.height=height+'px';}};
+ window.addEventListener('message',resize);
+ try{
+  const loaded=new Promise((r,j)=>{frame.onload=r;frame.onerror=j;});document.querySelector('#frames').append(frame);await loaded;
+  const doc=frame.contentDocument,win=frame.contentWindow;await doc.fonts.ready;await sleep(1600);
+  for(let i=0;i<12;i++){const previous=height;await sleep(180);if(previous===height&&i>=2)break;}
+  const screen=doc.querySelector('.device-screen');if(!screen)throw Error('Missing screen: '+item.id);
+  await Promise.all([...doc.images].map(img=>img.decode().catch(()=>{})));
+  let markup=await copy(screen,win,item.id+'-');
+  for(const extra of doc.body.children){if(extra!==doc.querySelector('#root')&&extra.matches('.sheet-overlay,.bottom-sheet,[role=dialog],[role=alertdialog]'))markup+=await copy(extra,win,item.id+'-');}
+  return {item,height,markup};
+ }finally{window.removeEventListener('message',resize);frame.remove();}
+}
+start.onclick=async()=>{
+ start.disabled=true;const results=new Array(atlasCases.length);let next=0,done=0;
+ try{
+  await Promise.all(Array.from({length:3},async()=>{while(next<atlasCases.length){const index=next++;results[index]=await capture(atlasCases[index]);done++;progress.value=done;status.textContent=`已导出 ${done} / ${atlasCases.length} · ${atlasLabel(atlasCases[index].title)}`;}}));
+  const fontCss=await fetch('/export-fonts.css').then(r=>r.text());
+  const groups=[...new Set(atlasCases.map(c=>c.group))];
+  const body=groups.map(group=>`<section><h2>${escape(atlasLabel(group))}</h2><div class="board">${results.filter(r=>r.item.group===group).map(r=>`<article><header>${r.item.id.split('-').at(-1).padStart(3,'0')}　${escape(atlasLabel(r.item.title))}</header><div class="screen" style="height:${r.height}px">${r.markup}</div></article>`).join('')}</div></section>`).join('');
+  const css=[...styles].map(([rules,cls])=>`.${cls}{${rules}}`).join('\n')+'\n'+pseudoStyles.join('\n');
+  const html=`<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bemi · 全部页面与状态 · Figma 导入</title><style>${fontCss}\n*{box-sizing:border-box}body{margin:0;padding:40px;background:#eeeaf3;font-family:'Nunito Sans',sans-serif;color:#19151f}h1{font-size:32px}h2{font-size:24px;margin:40px 0 24px}.board{display:grid;grid-template-columns:repeat(5,390px);gap:36px 28px;align-items:start}article{width:390px}header{height:48px;font-size:16px;font-weight:800}.screen{position:relative;transform:translateZ(0);width:390px;overflow:hidden;background:#bd88ff}button,input,textarea{font:inherit}svg{overflow:hidden}${css}\n.screen>div:first-child{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;transform:none!important;border-radius:0!important}*{animation:none!important;transition:none!important}</style></head><body><h1>Bemi · 全部页面与状态</h1><p>173 个页面 · 静态设计稿 · 2026-11-09</p>${body}</body></html>`;
+  const blob=new Blob([html],{type:'text/html;charset=utf-8'});download.href=URL.createObjectURL(blob);download.download='Bemi-Figma-完整弹窗-2026-11-09.html';download.hidden=false;status.textContent=`完成：${results.length} 个页面，${(blob.size/1024/1024).toFixed(1)} MB。所有图片、字体和样式已内嵌。`;
+ }catch(e){status.textContent='导出失败：'+e.message;start.disabled=false;console.error(e);}
+};
+</script></html>

@@ -1,0 +1,57 @@
+# 凭据与私钥
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.cer
+*.mobileprovision
+credentials*
+*secret*
+id_rsa*
+# 数据库与本地数据
+*.db
+*.sqlite
+*.sqlite3
+data/
+uploads/
+# 构建产物
+DerivedData/
+build/
+dist/
+node_modules/
+Pods/
+*.ipa
+.DS_Store
+xcuserdata/
+
+# 交接和本地工具的敏感配置
+.npmrc*
+.yarnrc*
+.netrc
+.env*
+*.env
+*.pfx
+*.p8
+*.jks
+*.keystore
+*.der
+*.crt
+*.keychain*
+*.provisionprofile
+*.db-*
+*.sqlite*
+*.realm*
+*.sql*
+*.mdb
+*.dump
+*.rdb
+*.bak
+*.log
+*.xcarchive/
+*.xcuserstate
+*.local
+.artifacts/
+
+# 交接原生工程的钥匙串读写源码，不含凭据
+!CredentialStore.swift
