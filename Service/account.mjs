@@ -7,6 +7,8 @@ import { directory, run, one, atomic, random, digest, requireThat, field } from 
 
 export const version = process.env.RULES_VERSION || '2026-12-29'
 export const bundle = 'com.zww.app.cn.com'
+// 仅信任明确列出的客户端。登录验签使用 Apple 公钥，与内购验单的私钥配置无关。
+const appleAudienceAllowlist = Object.freeze([bundle])
 const keys = createRemoteJWKSet(new URL('https://appleid.apple.com/auth/keys'))
 const mailDir = join(directory, 'mail')
 function issue(uid) {
@@ -39,7 +41,7 @@ export async function login(action, p) {
     try {
       const result = await jwtVerify(field(p.identity, 8192), keys, {
         issuer: 'https://appleid.apple.com',
-        audience: bundle,
+        audience: appleAudienceAllowlist,
         algorithms: ['RS256'],
         requiredClaims: ['exp', 'sub', 'iat']
       })

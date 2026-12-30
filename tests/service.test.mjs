@@ -5,6 +5,7 @@ import { join } from 'node:path'
 import { tmpdir } from 'node:os'
 import { once } from 'node:events'
 import { randomUUID } from 'node:crypto'
+import { exportJWK, generateKeyPair, SignJWT } from 'jose'
 import WebSocket from 'ws'
 process.env.BEMI_HOME = mkdtempSync(join(tmpdir(), 'bemi-test-'))
 process.env.LOCAL_MAIL = '1'
@@ -13,7 +14,7 @@ const { server } = await import('../Service/server.mjs')
 const { run, one, digest, db } = await import('../Service/db.mjs')
 const { version } = await import('../Service/account.mjs')
 const { seed } = await import('../Service/seed.mjs')
-const { credit, packs, balance } = await import('../Service/wallet.mjs')
+const { credit, packs, balance, testProducts } = await import('../Service/wallet.mjs')
 const demo = seed()
 server.listen(0, '127.0.0.1')
 await once(server, 'listening')
@@ -74,6 +75,63 @@ async function connect(user) {
   return ws
 }
 let a, b, c, room, alice, bob, qa
+test('Apple 白名单内可注册和再次登录，拒绝名单外受众和重复使用的挑战', async (t) => {
+  // 只在本测试进程的内存中提供临时公钥，实际请求仍走服务端验签和会话流程。
+  const { publicKey, privateKey } = await generateKeyPair('RS256')
+  const key = await exportJWK(publicKey)
+  const request = globalThis.fetch
+  t.mock.method(globalThis, 'fetch', (url, options) => {
+    if (String(url) === 'https://appleid.apple.com/auth/keys') {
+      return Promise.resolve(Response.json({ keys: [key] }))
+    }
+    return request(url, options)
+  })
+  const subject = randomUUID()
+  const consent = true
+  async function identity(nonce, audience) {
+    return new SignJWT({ nonce })
+      .setProtectedHeader({ alg: 'RS256' })
+      .setIssuer('https://appleid.apple.com')
+      .setSubject(subject)
+      .setAudience(audience)
+      .setIssuedAt()
+      .setExpirationTime('2m')
+      .sign(privateKey)
+  }
+  const { nonce } = await api('nonce', { consent })
+  const outside = await identity(nonce, 'com.zww.app.cn.com.other')
+  const denied = await api('apple', { consent, nonce, identity: outside }, '', 403)
+  assert.equal(denied.error, 'apple')
+  assert.equal(one('SELECT count(*) AS n FROM users WHERE apple=?', subject).n, 0)
+
+  const audience = 'com.zww.app.cn.com'
+  const signup = { consent, nonce, identity: await identity(nonce, audience) }
+  const first = await api('apple', signup)
+  const state = await api('state', {}, first.token)
+  assert.equal(state.user.agreed, false)
+  assert.equal(one('SELECT scope FROM users WHERE id=?', state.user.id).scope, 'normal')
+  await api('apple', signup, '', 403)
+
+  const next = await api('nonce', { consent })
+  const second = await api('apple', {
+    consent,
+    nonce: next.nonce,
+    identity: await identity(next.nonce, audience)
+  })
+  const signedIn = await api('state', {}, second.token)
+  assert.equal(signedIn.user.id, state.user.id)
+})
+test('无验单私钥时可核对测试包的 zww_1 映射，正式七档独立', () => {
+  assert.equal(process.env.APPLE_KEY_FILE, undefined)
+  assert.deepEqual(testProducts['com.zww.app.cn.com'], { productId: 'zww_1', priceUSD: 0.99 })
+  assert.equal(testProducts['com.zww.app.cn.com.other'], undefined)
+  assert.equal(packs.length, 7)
+  assert.equal(
+    packs.some(([id]) => id === 'zww_1'),
+    false
+  )
+  assert.deepEqual(packs[0], ['kabnsdbubxdv', 100, 0.99])
+})
 test('邮箱验证码、防重放、同意版本、资料门禁和普通账号空状态', async () => {
   a = await login('Rani')
   assert.deepEqual(a.state.people, [])

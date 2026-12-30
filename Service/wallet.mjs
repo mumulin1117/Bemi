@@ -8,6 +8,11 @@ import { bundle, authenticate } from './account.mjs'
 import { all, one, run, requireThat, field, atomic } from './db.mjs'
 import { sticker } from './realtime.mjs'
 
+// 测试包只核对商品映射，不加入客户端七档，也不作为入账依据。
+export const testProducts = {
+  [bundle]: { productId: 'zww_1', priceUSD: 0.99 }
+}
+
 export const packs = [
   ['kabnsdbubxdv', 100, 0.99],
   ['aupccpgpxmjn', 220, 1.99],
